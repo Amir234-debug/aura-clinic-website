@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aura Dental &amp; Aesthetic Studio | Lahore</title>
+<meta name="description" content="Explore dental care, orthodontics and skin treatments in Lahore. Compare starting prices, meet our specialists and request an appointment via WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aura Dental &amp; Aesthetic Studio">
+<meta property="og:description" content="Explore treatments, specialists and appointment options in Lahore.">
+<meta property="og:image" content="https://amir234-debug.github.io/aura-clinic-website/assets/5.jpg">
+<meta property="og:url" content="https://amir234-debug.github.io/aura-clinic-website/">
+<meta name="theme-color" content="#0d9488">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"></a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Navigation menu"><i data-i="menu"></i></button><nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#booking"><i data-i="calendar"></i>Book Appointment</a>
+
+</div></header>
+<main id="main">
+<section class="hero">
+<div class="scene"><img id="slide" src="assets/5.jpg" fetchpriority="high" alt="Sunlit dental suite with a turquoise treatment chair"></div>
+<div class="wrap intro">
+<div class="badge">Accepting New Patients</div>
+<h1>Healthy smiles.<br><em>Radiant skin.</em></h1>
+<p>Personalized dental and aesthetic care in Lahore, combining advanced technology with a gentle touch.</p>
+<div class="actions"><a class="btn" href="#booking">Book Appointment <i data-i="arrow"></i></a><a class="btn outline wa"><i data-i="wa"></i> WhatsApp Us</a></div>
+<div class="proof"><strong>G</strong><div><b>4.9</b> <span class="stars">★★★★★</span><small>Google Reviews</small></div></div>
+<div class="controls"><button aria-label="Previous photo">‹</button><span aria-live="polite">01 / 03</span><button aria-label="Next photo">›</button></div>
+</div></section>
+<div class="stats"><div class="wrap">
+<div><i data-i="award"></i><div><b>12+</b>Years Experience</div></div>
+<div><i data-i="users"></i><div><b>10,000+</b>Happy Patients</div></div>
+<div><i data-i="star"></i><div><b>4.9/5</b>Google Rating</div></div>
+<div><i data-i="shield"></i><div><b>3</b>Certified Specialists</div></div>
+</div></div>
+<noscript>Please enable JavaScript to browse treatments and request a visit.</noscript>
+<section id="services" class="wrap block">
+<small>Our services</small><h2>Treatments &amp; Services</h2>
+<div class="tools"><div id="filters" role="group" aria-label="Treatment category"></div><div id="currency" role="group" aria-label="Price currency"><button aria-pressed="true">PKR</button><button aria-pressed="false">USD</button></div></div>
+<div class="grid" id="cards" aria-live="polite"></div></section>
+<section id="doctors" class="tint"><div class="wrap block"><small>Our team</small><h2>Meet Our Specialists</h2><div class="grid" id="team"></div></div></section>
+<section id="results" class="wrap block split">
+<div class="photo"><img loading="lazy" src="assets/3.jpg" alt="Dentist discussing dental images with a patient"></div>
+<div><small>Results</small><h2>What could change for you?</h2>
+<h3>Brighter smiles</h3><p>Discuss the shade you want and compare it with your starting shade at your whitening visit.</p>
+<h3>Aligned teeth</h3><p>Review your bite and alignment with your orthodontist at each progress check.</p>
+<h3>Smoother skin</h3><p>Choose a texture or hydration goal and check in with your specialist after treatment.</p>
+<a href="#booking" class="link">Plan a consultation →</a></div></section>
+<section class="dark"><div class="wrap block"><small>Our standards</small><h2>Inside the Studio</h2>
+<div class="grid four">
+<article><i data-i="shield"></i><h3>Sterile instruments</h3>Sealed instrument packs opened for each visit.</article>
+<article><i data-i="scan"></i><h3>Digital imaging</h3>Digital X-rays and 3D scans for treatment planning.</article>
+<article><i data-i="heart"></i><h3>Gentle treatment</h3>Numbing options and breaks when you need them.</article>
+<article><i data-i="check"></i><h3>Transparent pricing</h3>A written estimate before treatment begins.</article>
+</div></div></section>
+<section class="wrap block" id="reviews"><small>Patient reviews</small><h2>In Our Patients’ Words</h2><div class="grid" id="quotes"></div><p class="demo">Portfolio preview · Illustrative reviews, profiles, ratings and clinic details.</p></section>
+<section id="booking" class="tint"><div class="wrap block"><small>Request a visit</small><h2>Book an Appointment</h2>
+<form id="form">
+<label>Patient name<input name="patient" required autocomplete="name" maxlength="70"></label>
+<label>Phone / WhatsApp<input type="tel" required name="phone" autocomplete="tel" placeholder="+92 300 1234567" maxlength="22"></label>
+<label>Email (optional)<input type="email" name="email" autocomplete="email" maxlength="100"></label>
+<label>Treatment<select required name="treatment" id="treatment"><option value="">Choose a treatment</option></select></label>
+<label>Preferred doctor<select name="doctor" id="doctor"></select></label>
+<label>Preferred date<input required type="date" name="date" id="date" aria-describedby="days"></label>
+<fieldset><legend>Time slot (Pakistan time)</legend><p id="days" aria-live="polite"></p><div id="slots"></div></fieldset>
+<label class="wide">Notes (optional)<textarea name="notes" rows="3" maxlength="300" placeholder="Scheduling preferences only. Please omit medical details."></textarea></label>
+<div class="wide"><p>Preview your request before sharing it on WhatsApp. Your visit is booked once the clinic confirms.</p><button class="btn">Review Appointment <i data-i="arrow"></i></button></div>
+</form></div></section>
+<section class="wrap block" id="faq"><small>FAQ</small><h2>Frequently Asked Questions</h2>
+<details><summary>Do you accept insurance?</summary><p>We provide itemized receipts. Please check coverage with your insurer before your visit.</p></details>
+<details><summary>What does a consultation cost?</summary><p>A dental consultation starts at PKR 2,000. Scans and treatments are quoted separately.</p></details>
+<details><summary>How are instruments sterilized?</summary><p>Reusable instruments are cleaned, packaged and steam sterilized between patients. Single-use items are discarded after each visit.</p></details>
+<details><summary>Can I cancel or reschedule?</summary><p>Call or message us with your reference at least 24 hours in advance when possible.</p></details>
+<details><summary>Do you offer emergency care?</summary><p>Call during clinic hours to check urgent appointment availability. WhatsApp requests are not monitored for emergencies.</p></details></section>
+<section id="contact" class="dark"><div class="wrap block split"><div><small>Contact</small><h2>Visit the Studio</h2><address></address><a class="btn wa">WhatsApp Us</a></div><table><caption>Clinic hours · Pakistan time</caption><tbody></tbody></table></div></section>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="#top"></a><span>Designed &amp; developed by <a href="https://github.com/Amir234-debug">Amir Ejaz</a></span></div></footer>
+<a class="float wa" aria-label="Chat on WhatsApp"><i data-i="wa"></i></a>
+<dialog aria-labelledby="summary"><small>Booking summary</small><h2 id="summary">Request ready</h2><b id="ref"></b><dl></dl><p>Send this request on WhatsApp and wait for the clinic to confirm your time.</p><a class="btn" id="send" target="_blank" rel="noopener noreferrer">Send Booking on WhatsApp</a><button id="edit">Edit request</button></dialog>
+</body></html>
+
